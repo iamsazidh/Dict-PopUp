@@ -109,7 +109,7 @@ When you double-click a word, **only that word** is sent to [dictionaryapi.dev](
 ## 🙏 Credits
 
 - 📚 Definitions come from the free [Free Dictionary API](https://dictionaryapi.dev/), which uses data from [Wiktionary](https://en.wiktionary.org/) under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.
-- 🤖 **This extension was built with [Claude](https://claude.ai), an AI assistant made by Anthropic**, in collaboration with [Md Sazid Hasan](https://github.com/iamsazidh).
+- 🤖 **This extension was built with [Claude](https://claude.ai), an AI assistant made by Anthropic**, in collaboration with [Md SazidHasan](https://github.com/iamsazidh).
 
 ---
 
